@@ -47,7 +47,6 @@ On GitHub, click **"Use this template"**. Or clone manually:
 ```bash
 git clone <this-repo-url> my-project
 cd my-project
-rm -rf .git && git init
 ```
 
 ### 2. Customize
